@@ -1,0 +1,46 @@
+body {
+  background: #f2f2f2;
+  font-family: Arial;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.upload-box, .rules {
+  margin: 20px auto;
+  text-align: center;
+}
+
+.rules input {
+  margin: 5px;
+  padding: 8px;
+  width: 250px;
+}
+
+#checkBtn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 25px;
+  background: black;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  margin-top: 25px;
+  background: white;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #aaa;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}

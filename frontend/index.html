@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PDF Rule Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>PDF Rule Checker</h1>
+
+  <div class="upload-box">
+    <input type="file" id="pdfFile" accept="application/pdf" />
+  </div>
+
+  <div class="rules">
+    <input type="text" id="rule1" placeholder="Enter Rule 1" />
+    <input type="text" id="rule2" placeholder="Enter Rule 2" />
+    <input type="text" id="rule3" placeholder="Enter Rule 3" />
+  </div>
+
+  <button id="checkBtn">Check Document</button>
+
+  <table id="resultTable">
+    <thead>
+      <tr>
+        <th>Rule</th>
+        <th>Status</th>
+        <th>Evidence</th>
+        <th>Reasoning</th>
+        <th>Confidence</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
